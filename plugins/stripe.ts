@@ -4,7 +4,7 @@ export default defineNuxtPlugin(async nuxtApp => {
     const config = useRuntimeConfig();
     
     try {
-        const stripe = await loadStripe(config.STRIPE_PUBLIC_KEY);
+        const stripe = await loadStripe(config.public.STRIPE_PUBLIC_KEY);
 
         if (stripe) {
             nuxtApp.vueApp.provide('stripe', stripe);
