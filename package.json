@@ -9,6 +9,9 @@
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare"
   },
+  "engines": {
+    "node": "26.x"
+  },
   "dependencies": {
     "@morev/vue-transitions": "^3.0.2",
     "@stripe/stripe-js": "^3.3.0",
